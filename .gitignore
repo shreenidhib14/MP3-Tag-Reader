@@ -1,0 +1,9 @@
+# Executables
+mp3_reader
+mp3_reader_asan
+
+# MP3 test files
+*.mp3
+
+# Object files
+*.o
