@@ -7,3 +7,11 @@ mp3_reader_asan
 
 # Object files
 *.o
+# Backup files
+*.bak
+*.before_editor
+*.comment_work
+*.wrongcopy
+
+# Generated album artwork
+album_art_*.jpg
